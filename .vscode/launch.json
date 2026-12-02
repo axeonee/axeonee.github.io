@@ -9,8 +9,9 @@
             "type": "firefox",
             "request": "launch",
             "reAttach": true,
-            "url": "http://localhost/index.html",
-            "webRoot": "${workspaceFolder}"
+            "url": "${workspaceFolder}/index.html",
+            "webRoot": "${workspaceFolder}",
+            "firefoxExecutable": "/home/axeone/apps/firefox/firefox"
         },
         {
             "name": "Attach",
